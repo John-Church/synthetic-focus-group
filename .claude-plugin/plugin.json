@@ -1,0 +1,17 @@
+{
+  "name": "synthetic-focus-group",
+  "version": "1.0.0",
+  "description": "Test marketing messages, product concepts, and landing pages against synthetic customer personas using Semantic Similarity Rating (SSR) methodology from academic research",
+  "author": {
+    "name": "RentLeap"
+  },
+  "homepage": "https://github.com/rentleap/synthetic-focus-group",
+  "keywords": [
+    "marketing",
+    "focus-group",
+    "personas",
+    "testing",
+    "ssr",
+    "embeddings"
+  ]
+}

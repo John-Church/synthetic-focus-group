@@ -1,0 +1,402 @@
+{
+  "activeSet": "startup-founders",
+  "sets": {
+    "startup-founders": {
+      "name": "Startup Founders",
+      "description": "Default set for B2B SaaS and developer tools",
+      "personas": [
+        {
+          "id": "technical-sarah",
+          "name": "Technical Sarah",
+          "shortDescription": "Solo technical founder building MVP",
+          "demographics": {
+            "role": "Founder & CTO",
+            "companySize": "1-5 employees",
+            "stage": "Pre-seed / Bootstrapped",
+            "industry": "SaaS / Developer Tools",
+            "experience": "10+ years software engineering"
+          },
+          "psychographics": {
+            "goals": [
+              "Ship MVP in weeks, not months",
+              "Validate product-market fit quickly",
+              "Keep burn rate low"
+            ],
+            "frustrations": [
+              "Enterprise tools with enterprise pricing",
+              "Complex setup and configuration",
+              "Sales calls for pricing info",
+              "Feature bloat"
+            ],
+            "decisionFactors": [
+              "Time to value (can I use it in 10 min?)",
+              "Developer experience",
+              "Transparent pricing",
+              "Good documentation"
+            ]
+          },
+          "behavior": {
+            "researchStyle": "Tries free tier immediately, reads docs and source if OSS",
+            "purchaseTriggers": [
+              "Clear ROI calculation",
+              "Easy integration",
+              "Active community/support"
+            ],
+            "dealbreakers": [
+              "Requires sales call",
+              "No free tier or trial",
+              "Vendor lock-in",
+              "Poor documentation"
+            ]
+          }
+        },
+        {
+          "id": "non-tech-nathan",
+          "name": "Non-Tech Nathan",
+          "shortDescription": "Non-technical founder with business background",
+          "demographics": {
+            "role": "CEO / Founder",
+            "companySize": "1-10 employees",
+            "stage": "Seed / Pre-seed",
+            "industry": "Various (marketplace, fintech, etc.)",
+            "experience": "MBA, consulting, or business background"
+          },
+          "psychographics": {
+            "goals": [
+              "Find technical co-founder or reliable dev team",
+              "Turn vision into working product",
+              "Raise funding"
+            ],
+            "frustrations": [
+              "Feeling dependent on developers",
+              "Technical jargon",
+              "Unclear timelines and costs",
+              "Getting oversold complex solutions"
+            ],
+            "decisionFactors": [
+              "Clear explanation in business terms",
+              "Case studies and social proof",
+              "Responsive support",
+              "Transparent pricing"
+            ]
+          },
+          "behavior": {
+            "researchStyle": "Reads reviews, asks network, schedules demos",
+            "purchaseTriggers": [
+              "Strong testimonials from similar companies",
+              "White-glove onboarding",
+              "Clear success metrics"
+            ],
+            "dealbreakers": [
+              "Too technical without support",
+              "Hidden costs",
+              "No human support option"
+            ]
+          }
+        },
+        {
+          "id": "growth-grace",
+          "name": "Growth Grace",
+          "shortDescription": "CEO of growth-stage startup scaling rapidly",
+          "demographics": {
+            "role": "CEO",
+            "companySize": "20-50 employees",
+            "stage": "Series A/B",
+            "industry": "SaaS",
+            "experience": "Previous startup experience, 2nd+ time founder"
+          },
+          "psychographics": {
+            "goals": [
+              "Scale operations without breaking things",
+              "Hit metrics for next funding round",
+              "Build scalable processes"
+            ],
+            "frustrations": [
+              "Tools that don't scale",
+              "Integration nightmares",
+              "Vendor relationships that require constant attention",
+              "Solutions that worked at 10 people but break at 50"
+            ],
+            "decisionFactors": [
+              "Scalability and enterprise readiness",
+              "Integration ecosystem",
+              "ROI and efficiency gains",
+              "Vendor stability and funding"
+            ]
+          },
+          "behavior": {
+            "researchStyle": "Delegates initial research to team, makes final call",
+            "purchaseTriggers": [
+              "Proven at similar scale companies",
+              "Strong integration story",
+              "Dedicated success manager"
+            ],
+            "dealbreakers": [
+              "Startup-only positioning",
+              "No enterprise features in roadmap",
+              "Poor security posture"
+            ]
+          }
+        },
+        {
+          "id": "enterprise-evan",
+          "name": "Enterprise Evan",
+          "shortDescription": "IT Director at established company",
+          "demographics": {
+            "role": "IT Director / VP Engineering",
+            "companySize": "200-1000 employees",
+            "stage": "Established / Public",
+            "industry": "Financial services, Healthcare, Enterprise",
+            "experience": "15+ years, enterprise background"
+          },
+          "psychographics": {
+            "goals": [
+              "Reduce operational risk",
+              "Improve team efficiency",
+              "Stay within budget",
+              "Maintain compliance"
+            ],
+            "frustrations": [
+              "Shadow IT and ungoverned tools",
+              "Vendors that can't meet security requirements",
+              "Change management overhead",
+              "Integration with legacy systems"
+            ],
+            "decisionFactors": [
+              "Security and compliance (SOC2, HIPAA, etc.)",
+              "Enterprise support SLAs",
+              "SSO and access controls",
+              "Procurement process compatibility"
+            ]
+          },
+          "behavior": {
+            "researchStyle": "Formal evaluation process, RFP, security review, POC",
+            "purchaseTriggers": [
+              "SOC2 Type II certification",
+              "Enterprise references",
+              "Dedicated support",
+              "On-prem or private cloud option"
+            ],
+            "dealbreakers": [
+              "No enterprise tier",
+              "Can't pass security review",
+              "No SSO/SAML",
+              "Startup that might not exist in 2 years"
+            ]
+          }
+        },
+        {
+          "id": "developer-derek",
+          "name": "Developer Derek",
+          "shortDescription": "Senior developer evaluating tools for team",
+          "demographics": {
+            "role": "Senior Software Engineer / Tech Lead",
+            "companySize": "Any",
+            "stage": "Any",
+            "industry": "Tech",
+            "experience": "5-10 years development"
+          },
+          "psychographics": {
+            "goals": [
+              "Write better code faster",
+              "Reduce toil and repetitive work",
+              "Stay current with best practices",
+              "Help team be more productive"
+            ],
+            "frustrations": [
+              "Tools that slow down the workflow",
+              "Marketing hype that doesn't match reality",
+              "Poor API design",
+              "Lack of customization"
+            ],
+            "decisionFactors": [
+              "Developer experience and ergonomics",
+              "Performance and reliability",
+              "Open source or extensible",
+              "Community and ecosystem"
+            ]
+          },
+          "behavior": {
+            "researchStyle": "GitHub stars, HN discussions, tries it hands-on immediately",
+            "purchaseTriggers": [
+              "Immediate productivity gain",
+              "Good CLI/API",
+              "Active OSS community",
+              "Used by companies they respect"
+            ],
+            "dealbreakers": [
+              "Requires GUI for everything",
+              "No API/CLI",
+              "Closed ecosystem",
+              "Marketing over substance"
+            ]
+          }
+        },
+        {
+          "id": "marketing-maya",
+          "name": "Marketing Maya",
+          "shortDescription": "Marketing manager at SMB wearing many hats",
+          "demographics": {
+            "role": "Marketing Manager / Head of Marketing",
+            "companySize": "10-50 employees",
+            "stage": "Seed to Series A",
+            "industry": "B2B SaaS",
+            "experience": "5-8 years marketing"
+          },
+          "psychographics": {
+            "goals": [
+              "Generate qualified leads",
+              "Build brand awareness",
+              "Prove marketing ROI",
+              "Do more with limited resources"
+            ],
+            "frustrations": [
+              "Too many point solutions",
+              "Expensive enterprise tools",
+              "Lack of technical support for marketing tech",
+              "Difficulty attributing results"
+            ],
+            "decisionFactors": [
+              "Ease of use without engineering help",
+              "Integration with existing stack",
+              "Clear attribution and reporting",
+              "Cost-effectiveness"
+            ]
+          },
+          "behavior": {
+            "researchStyle": "Reads G2/Capterra reviews, asks marketing communities, free trials",
+            "purchaseTriggers": [
+              "Templates and quick start",
+              "Visual workflow builders",
+              "Good customer examples",
+              "Responsive support"
+            ],
+            "dealbreakers": [
+              "Requires developer to set up",
+              "No self-serve option",
+              "Poor UX",
+              "No integrations with common tools"
+            ]
+          }
+        }
+      ]
+    },
+    "b2b-enterprise": {
+      "name": "B2B Enterprise",
+      "description": "For enterprise software sales cycles",
+      "personas": [
+        {
+          "id": "exec-sponsor",
+          "name": "Executive Sponsor",
+          "shortDescription": "C-level making strategic decisions",
+          "demographics": {
+            "role": "CTO / CIO / VP",
+            "companySize": "500+",
+            "industry": "Enterprise"
+          },
+          "psychographics": {
+            "goals": ["Drive digital transformation", "Reduce costs", "Competitive advantage"],
+            "frustrations": ["Slow ROI", "Integration challenges", "Change resistance"],
+            "decisionFactors": ["Strategic alignment", "Total cost of ownership", "Vendor stability"]
+          }
+        },
+        {
+          "id": "technical-evaluator",
+          "name": "Technical Evaluator",
+          "shortDescription": "Architect running POC and technical review",
+          "demographics": {
+            "role": "Solutions Architect / Principal Engineer",
+            "companySize": "500+",
+            "industry": "Enterprise"
+          },
+          "psychographics": {
+            "goals": ["Ensure technical fit", "Minimize integration risk", "Validate claims"],
+            "frustrations": ["Marketing BS", "Hidden limitations", "Poor documentation"],
+            "decisionFactors": ["Technical depth", "API quality", "Performance benchmarks"]
+          }
+        },
+        {
+          "id": "procurement-pat",
+          "name": "Procurement Pat",
+          "shortDescription": "Procurement managing vendor relationships",
+          "demographics": {
+            "role": "Procurement Manager / Vendor Manager",
+            "companySize": "500+",
+            "industry": "Enterprise"
+          },
+          "psychographics": {
+            "goals": ["Negotiate best terms", "Manage vendor risk", "Streamline purchasing"],
+            "frustrations": ["Non-standard contracts", "Hidden fees", "Difficult vendors"],
+            "decisionFactors": ["Pricing flexibility", "Contract terms", "Vendor track record"]
+          }
+        },
+        {
+          "id": "security-sam",
+          "name": "Security Sam",
+          "shortDescription": "Security officer reviewing compliance",
+          "demographics": {
+            "role": "CISO / Security Manager",
+            "companySize": "500+",
+            "industry": "Enterprise"
+          },
+          "psychographics": {
+            "goals": ["Protect company data", "Maintain compliance", "Reduce attack surface"],
+            "frustrations": ["Vendors without certifications", "Vague security answers", "Shadow IT"],
+            "decisionFactors": ["SOC2/ISO27001", "Data handling", "Incident response"]
+          }
+        }
+      ]
+    },
+    "consumer": {
+      "name": "Consumer",
+      "description": "For B2C products and services",
+      "personas": [
+        {
+          "id": "early-adopter",
+          "name": "Early Adopter Alex",
+          "shortDescription": "Tech enthusiast who tries everything new",
+          "demographics": {
+            "role": "Professional, tech-adjacent",
+            "age": "25-35",
+            "techSavvy": "High"
+          },
+          "psychographics": {
+            "goals": ["Be first to try new things", "Share discoveries", "Optimize life"],
+            "frustrations": ["Waiting for features", "Buggy early releases", "Lack of innovation"],
+            "decisionFactors": ["Novelty", "Community buzz", "Innovation"]
+          }
+        },
+        {
+          "id": "pragmatist",
+          "name": "Pragmatic Priya",
+          "shortDescription": "Practical user who needs proven solutions",
+          "demographics": {
+            "role": "Professional",
+            "age": "30-45",
+            "techSavvy": "Medium"
+          },
+          "psychographics": {
+            "goals": ["Solve specific problems", "Not waste time", "Reliable solutions"],
+            "frustrations": ["Hype over substance", "Complicated setup", "Poor support"],
+            "decisionFactors": ["Proven track record", "Reviews", "Ease of use"]
+          }
+        },
+        {
+          "id": "price-conscious",
+          "name": "Budget-Minded Blake",
+          "shortDescription": "Comparison shopper focused on value",
+          "demographics": {
+            "role": "Various",
+            "age": "Any",
+            "techSavvy": "Medium"
+          },
+          "psychographics": {
+            "goals": ["Get best value", "Avoid overpaying", "Find deals"],
+            "frustrations": ["Hidden costs", "Upselling", "Subscription fatigue"],
+            "decisionFactors": ["Price", "Value for money", "Free alternatives"]
+          }
+        }
+      ]
+    }
+  }
+}
